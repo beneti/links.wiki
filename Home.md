@@ -1,3 +1,4 @@
+![](http://primitivaatos.com.br/home/wp-content/uploads/2015/10/sendoumdoador.png)
 * [Americanas.com](http://oferta.vc/og2U)
 * [RicardoEletro](http://oferta.vc/og3n)
 * [Submarino](http://oferta.vc/og3x)
